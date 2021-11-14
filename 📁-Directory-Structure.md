@@ -23,13 +23,13 @@
       |                    |    └── 📂 secret
       |                    |         └── 📄 Secret.java
       |                    ├── 📂 src
-      |                    |    ├── 📂 application
-      |                    |    ├── 📂 common
-      |                    |    ├── 📂 company
-      |                    |    ├── 📂 employment
-      |                    |    ├── 📂 profile
-      |                    |    ├── 📂 resume
-      |                    |    └── 📂 user
+      |                    |    ├── 📂 application # 구현 x
+      |                    |    ├── 📂 common # model, Controller, Service, Provider, Dao 포함
+      |                    |    ├── 📂 company # model, Controller, Service, Provider, Dao 포함
+      |                    |    ├── 📂 employment # model, Controller, Service, Provider, Dao 포함
+      |                    |    ├── 📂 profile # model, Controller, Service, Provider, Dao 포함
+      |                    |    ├── 📂 resume # model, Controller, Service, Provider, Dao 포함
+      |                    |    └── 📂 user # model, Controller, Service, Provider, Dao 포함
       |                    ├── 📂 utils
       |                    |    ├── 📄 AES128.java
       |                    |    ├── 📄 JwtService.java
